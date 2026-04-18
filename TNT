@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>TNT PSP</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #0b0b0b;
+  color: white;
+}
+
+/* TOPO */
+header {
+  background: linear-gradient(90deg, #c40000, #ff0000);
+  padding: 15px;
+  text-align: center;
+  font-size: 26px;
+  font-weight: bold;
+}
+
+/* MENU */
+nav {
+  display: flex;
+  justify-content: space-around;
+  background: #111;
+  padding: 10px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  color: red;
+}
+
+/* BANNER PRINCIPAL */
+.banner {
+  position: relative;
+}
+
+.banner img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.banner-text {
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+/* POSTS */
+.container {
+  padding: 10px;
+}
+
+.post {
+  background: #1a1a1a;
+  margin-bottom: 15px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 0 15px rgba(255,0,0,0.4);
+  transition: 0.3s;
+}
+
+.post:hover {
+  transform: scale(1.02);
+}
+
+.post img {
+  width: 100%;
+}
+
+/* CONTEÚDO */
+.post-content {
+  padding: 12px;
+}
+
+.post-content h2 {
+  color: #ff2a2a;
+}
+
+/* BOTÃO */
+.like-btn {
+  background: none;
+  border: none;
+  color: #ff2a2a;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+/* RODAPÉ */
+footer {
+  text-align: center;
+  padding: 15px;
+  background: #111;
+}
+</style>
+
+</head>
+
+<body>
+
+<header>TNT PSP ⚽🔥</header>
+
+<nav>
+  <a href="#">Início</a>
+  <a href="#">Notícias</a>
+  <a href="#">Jogadores</a>
+</nav>
+
+<!-- BANNER -->
+<div class="banner">
+  <img src="https://via.placeholder.com/600x300">
+  <div class="banner-text">Craque decide final com golaço!</div>
+</div>
+
+<!-- POSTS -->
+<div class="container">
+
+  <div class="post">
+    <img src="https://via.placeholder.com/400x200">
+    <div class="post-content">
+      <h2>Campeão!</h2>
+      <p>Time vence final e levanta o troféu.</p>
+      <button class="like-btn" onclick="curtir(this)">❤️ Curtir</button>
+    </div>
+  </div>
+
+  <div class="post">
+    <img src="https://via.placeholder.com/400x200">
+    <div class="post-content">
+      <h2>Mercado da bola!</h2>
+      <p>Nova contratação agita torcida.</p>
+      <button class="like-btn" onclick="curtir(this)">❤️ Curtir</button>
+    </div>
+  </div>
+
+</div>
+
+<footer>© TNT PSP - Site Oficial</footer>
+
+<script>
+function curtir(btn) {
+  btn.innerHTML = "❤️ Curtido!";
+}
+</script>
+
+</body>
+</html>
